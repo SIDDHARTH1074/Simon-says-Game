@@ -1,0 +1,1 @@
+This is JavaScript based developed game which is Simon says game.
